@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARUNcableIPTV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>ARUNcable<span>IPTV</span></h1>
+        </div>
+        <input type="text" id="searchBar" placeholder="🔍 Search Tamil or Indian channels...">
+    </header>
+
+    <main id="app">
+        <section id="player-section">
+            <video id="videoPlayer" controls autoplay playsinline></video>
+            <div id="status-bar">
+                <span id="nowPlaying">Select a channel to start streaming</span>
+            </div>
+        </section>
+
+        <section class="category">
+            <h2>📺 Tamil Channels</h2>
+            <div id="tamil-list" class="channel-grid">Loading...</div>
+        </section>
+
+        <section class="category">
+            <h2>🇮🇳 Indian Channels</h2>
+            <div id="india-list" class="channel-grid"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

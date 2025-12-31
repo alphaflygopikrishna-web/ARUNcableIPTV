@@ -1,0 +1,9 @@
+{
+  "name": "ARUNcableIPTV",
+  "short_name": "ARUNcable",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#00d2ff",
+  "icons": [{ "src": "logo.png", "sizes": "512x512", "type": "image/png" }]
+}
